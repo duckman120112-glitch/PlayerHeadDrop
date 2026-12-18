@@ -1,0 +1,15 @@
+name: PlayerHeadDrop
+version: 1.0.0
+main: com.example.playerheaddrop.PlayerHeadDrop
+api-version: '26.2'
+description: 플레이어가 죽으면 머리를 떨굽니다.
+commands:
+  playerheaddrop:
+    description: 설정을 다시 불러옵니다.
+    usage: /playerheaddrop reload
+    aliases: [phd]
+    permission: playerheaddrop.reload
+permissions:
+  playerheaddrop.reload:
+    description: 설정 리로드 권한
+    default: op

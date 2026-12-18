@@ -1,0 +1,16 @@
+# 머리를 떨굴 확률 (0 ~ 100)
+drop-chance: 100.0
+
+# true: 다른 플레이어에게 죽었을 때만 머리를 떨굼
+only-player-kill: false
+
+# true: keepInventory가 켜져 있으면 머리를 떨구지 않음
+respect-keep-inventory: false
+
+# 머리 이름 (%player% = 죽은 플레이어 이름, & 색상코드 사용 가능)
+head-name: "&e%player%&f의 머리"
+
+# 머리 설명(Lore). 비우려면 [] 로 두세요.
+head-lore:
+  - "&7죽은 플레이어: &f%player%"
+  - "&7처치한 사람: &f%killer%"
